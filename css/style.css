@@ -66,8 +66,10 @@ body {
 img.mancoding {
   height: 500px;
   width: 700px;
+  max-width: 50%;
+  object-fit: cover;
+  position: relative;
   display: inline-block;
-  align-items: right;
   z-index: 1;
   mask-image: linear-gradient(to left, rgba(0, 0, 0, 1.0) 50%, transparent 100%);
 }
@@ -77,7 +79,8 @@ img.mancoding {
   max-width: 1080px;
   margin: 0 auto;
   padding: 60px;
-  z-index: 10;
+  z-index: 2;
+  position: relative;
 }
 
 .menu {
@@ -108,6 +111,9 @@ img.mancoding {
   color: #ffffff;
   padding: 0px;
   display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
 }
 
 .etiqueta {
@@ -123,8 +129,13 @@ img.mancoding {
 
 .btn-hability {
   color: var(--cor-texto-claro);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   font-weight: bold;
+}
+
+.btn-hability:hover {
+  color: var(--cor-destaque);
 }
 
 .card .etiqueta {

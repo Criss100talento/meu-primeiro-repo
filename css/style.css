@@ -13,7 +13,8 @@
   --cor-texto: rgb(41, 49, 28);
   --cor-texto-suave: rgb(68, 81, 47);
   --cor-texto-claro: rgb(225, 246, 188);
-  --cor-borda: #cbe1d0;
+  --cor-borda: #d2ffdd; 
+  --cor-luz: rgb(255, 255, 255);
 }
 
 /* Reset básico */
@@ -183,7 +184,6 @@ img.mancoding {
 .cabecalho-pagina {
   background-color: var(--cor-fundo-suave);
   padding: 40px 0;
-  border-bottom: 1px solid var(--cor-borda);
 }
 
 .cabecalho-pagina h1 {
@@ -301,6 +301,30 @@ img.mancoding {
   border: 1px solid var(--cor-borda);
   border-radius: 6px;
   font-size: 0.95rem;
+}
+
+.perguntasfrequentes {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--cor-borda);
+  background-color: var(--cor-luz);
+  border-radius: 8px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+.perguntasfrequentes h3 {
+  color: var(--cor-primaria-escura);
+  margin-bottom: 10px;
+  padding-top: 10px;
+  text-align: left;
+}
+
+.perguntasfrequentes p {
+  text-align: left;
+  margin-left: 5%;
+  color: var(--cor-texto-suave);
 }
 
 /* Rodapé */

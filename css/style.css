@@ -179,6 +179,13 @@ img.mancoding {
   color: var(--cor-primaria-escura);
 }
 
+.btn-ebook {
+  color: var(--cor-luz);
+  background-color: var(--cor-primaria-escura);
+  text-align: center;
+  text-decoration: bold;
+}
+
 .secao .btn-primario,
 .card .btn-primario {
   background-color: var(--cor-primaria);
@@ -280,10 +287,9 @@ img.mancoding {
 
 /* Caixa reservada para Banner */
 .caixa-banner {
-  border: 2px dashed var(--cor-primaria);
+  
   background-color: var(--cor-fundo-suave);
-  border-radius: 10px;
-  padding: 48px 20px;
+
   text-align: center;
   color: var(--cor-texto-suave);
 }
@@ -292,6 +298,9 @@ img.mancoding {
   max-width: 100%;
   height: auto;
   border-radius: 8px;
+  border-radius: 10px;
+  padding: 0px;
+  border: 2px solid rgb(15, 27, 11);
 }
 
 /* Formulário simulado da Landing Page */
